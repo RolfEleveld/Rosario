@@ -634,6 +634,10 @@
     <item id="Ros_r_s_12" href="OEBPS/Resos/Letania-del-Espiritu-Santo.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_s_13" href="OEBPS/Resos/Letania-del-Sagrado-Corazon-de-Jesus.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_s_14" href="OEBPS/Resos/Letania-del-Santo-Nombre-de-Jesus.xhtml" media-type="application/xhtml+xml" />
+    <item id="Ros_r_s_29" href="OEBPS/Resos/Letania-de-Desagravio-al-Santisimo-Sacramento.xhtml" media-type="application/xhtml+xml" />
+    <item id="Ros_r_s_30" href="OEBPS/Resos/Letania-de-la-Preciosima-Sangre.xhtml" media-type="application/xhtml+xml" />
+    <item id="Ros_r_s_31" href="OEBPS/Resos/Letania-de-los-Santos.xhtml" media-type="application/xhtml+xml" />
+    <item id="Ros_r_s_32" href="OEBPS/Resos/Letania-del-Santisimo-Sacramento.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_s_15" href="OEBPS/Resos/Oh-Senora-Mia.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_s_16" href="OEBPS/Resos/Oracion-Al-Espiritu-Santo.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_s_17" href="OEBPS/Resos/San-Gabriel-Arcangel.xhtml" media-type="application/xhtml+xml" />
@@ -648,10 +652,6 @@
     <item id="Ros_r_s_26" href="OEBPS/Resos/Soberano-Santuario.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_s_27" href="OEBPS/Resos/Ven-Espiritu-Santo.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_s_28" href="OEBPS/Resos/Ave-Maris-Stella.xhtml" media-type="application/xhtml+xml" />
-    <item id="Ros_r_s_29" href="OEBPS/Resos/Letania-de-Desagravio-al-Santisimo-Sacramento.xhtml" media-type="application/xhtml+xml" />
-    <item id="Ros_r_s_30" href="OEBPS/Resos/Letania-de-la-Preciosima-Sangre.xhtml" media-type="application/xhtml+xml" />
-    <item id="Ros_r_s_31" href="OEBPS/Resos/Letania-de-los-Santos.xhtml" media-type="application/xhtml+xml" />
-    <item id="Ros_r_s_32" href="OEBPS/Resos/Letania-del-Santisimo-Sacramento.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_Lun_la_0_01" href="OEBPS/Navigation/Lunes-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_Lun_la_0_02" href="OEBPS/Resos/Senal-de-la-santa-cruz-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_Lun_la_0_03" href="OEBPS/Resos/Ven-Espiritu-Santo-la.xhtml" media-type="application/xhtml+xml" />
@@ -1271,7 +1271,13 @@
     <item id="Ros_r_la_s_06" href="OEBPS/Resos/Divina-Providencia-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_la_s_07" href="OEBPS/Resos/Gloria-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_la_s_08" href="OEBPS/Resos/Letania-de-la-Virgen-Maria-la.xhtml" media-type="application/xhtml+xml" />
+    <item id="Ros_r_la_s_25" href="OEBPS/Resos/Letania-del-Espiritu-Santo-la.xhtml" media-type="application/xhtml+xml" />
+    <item id="Ros_r_la_s_26" href="OEBPS/Resos/Letania-del-Sagrado-Corazon-de-Jesus-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_la_s_09" href="OEBPS/Resos/Letania-de-San-Jose-la.xhtml" media-type="application/xhtml+xml" />
+    <item id="Ros_r_la_s_27" href="OEBPS/Resos/Letania-del-Santo-Nombre-de-Jesus-la.xhtml" media-type="application/xhtml+xml" />
+    <item id="Ros_r_la_s_29" href="OEBPS/Resos/Letania-de-la-Preciosima-Sangre-la.xhtml" media-type="application/xhtml+xml" />
+    <item id="Ros_r_la_s_30" href="OEBPS/Resos/Letania-de-los-Santos-la.xhtml" media-type="application/xhtml+xml" />
+    <item id="Ros_r_la_s_31" href="OEBPS/Resos/Letania-del-Santisimo-Sacramento-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_la_s_10" href="OEBPS/Resos/Dulce-Madre-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_la_s_11" href="OEBPS/Resos/Oh-Senora-Mia-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_la_s_12" href="OEBPS/Resos/Soberano-Santuario-la.xhtml" media-type="application/xhtml+xml" />
@@ -1287,13 +1293,7 @@
     <item id="Ros_r_la_s_22" href="OEBPS/Resos/Senal-de-la-santa-cruz-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_la_s_23" href="OEBPS/Resos/Bajo-tu-amparo-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_la_s_24" href="OEBPS/Resos/Ven-Espiritu-Santo-la.xhtml" media-type="application/xhtml+xml" />
-    <item id="Ros_r_la_s_25" href="OEBPS/Resos/Letania-del-Espiritu-Santo-la.xhtml" media-type="application/xhtml+xml" />
-    <item id="Ros_r_la_s_26" href="OEBPS/Resos/Letania-del-Sagrado-Corazon-de-Jesus-la.xhtml" media-type="application/xhtml+xml" />
-    <item id="Ros_r_la_s_27" href="OEBPS/Resos/Letania-del-Santo-Nombre-de-Jesus-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_r_la_s_28" href="OEBPS/Resos/Ave-Maris-Stella-la.xhtml" media-type="application/xhtml+xml" />
-    <item id="Ros_r_la_s_29" href="OEBPS/Resos/Letania-de-la-Preciosima-Sangre-la.xhtml" media-type="application/xhtml+xml" />
-    <item id="Ros_r_la_s_30" href="OEBPS/Resos/Letania-de-los-Santos-la.xhtml" media-type="application/xhtml+xml" />
-    <item id="Ros_r_la_s_31" href="OEBPS/Resos/Letania-del-Santisimo-Sacramento-la.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_Lun_de_0_01" href="OEBPS/Navigation/Lunes-de.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_Lun_de_0_02" href="OEBPS/Resos/Senal-de-la-santa-cruz-de.xhtml" media-type="application/xhtml+xml" />
     <item id="Ros_Lun_de_0_03" href="OEBPS/Resos/Ven-Espiritu-Santo-de.xhtml" media-type="application/xhtml+xml" />
@@ -3846,6 +3846,10 @@
     <itemref idref="Ros_r_s_12" />
     <itemref idref="Ros_r_s_13" />
     <itemref idref="Ros_r_s_14" />
+    <itemref idref="Ros_r_s_29" />
+    <itemref idref="Ros_r_s_30" />
+    <itemref idref="Ros_r_s_31" />
+    <itemref idref="Ros_r_s_32" />
     <itemref idref="Ros_r_s_15" />
     <itemref idref="Ros_r_s_16" />
     <itemref idref="Ros_r_s_17" />
@@ -3860,10 +3864,6 @@
     <itemref idref="Ros_r_s_26" />
     <itemref idref="Ros_r_s_27" />
     <itemref idref="Ros_r_s_28" />
-    <itemref idref="Ros_r_s_29" />
-    <itemref idref="Ros_r_s_30" />
-    <itemref idref="Ros_r_s_31" />
-    <itemref idref="Ros_r_s_32" />
     <itemref idref="nav" />
     <itemref idref="Ros_Lun_la_0_01" />
     <itemref idref="Ros_Lun_la_0_02" />
@@ -4484,7 +4484,13 @@
     <itemref idref="Ros_r_la_s_06" />
     <itemref idref="Ros_r_la_s_07" />
     <itemref idref="Ros_r_la_s_08" />
+    <itemref idref="Ros_r_la_s_25" />
+    <itemref idref="Ros_r_la_s_26" />
     <itemref idref="Ros_r_la_s_09" />
+    <itemref idref="Ros_r_la_s_27" />
+    <itemref idref="Ros_r_la_s_29" />
+    <itemref idref="Ros_r_la_s_30" />
+    <itemref idref="Ros_r_la_s_31" />
     <itemref idref="Ros_r_la_s_10" />
     <itemref idref="Ros_r_la_s_11" />
     <itemref idref="Ros_r_la_s_12" />
@@ -4500,13 +4506,7 @@
     <itemref idref="Ros_r_la_s_22" />
     <itemref idref="Ros_r_la_s_23" />
     <itemref idref="Ros_r_la_s_24" />
-    <itemref idref="Ros_r_la_s_25" />
-    <itemref idref="Ros_r_la_s_26" />
-    <itemref idref="Ros_r_la_s_27" />
     <itemref idref="Ros_r_la_s_28" />
-    <itemref idref="Ros_r_la_s_29" />
-    <itemref idref="Ros_r_la_s_30" />
-    <itemref idref="Ros_r_la_s_31" />
     <itemref idref="Ros_Lun_de_0_01" />
     <itemref idref="Ros_Lun_de_0_02" />
     <itemref idref="Ros_Lun_de_0_03" />
